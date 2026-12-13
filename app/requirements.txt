@@ -1,0 +1,10 @@
+# CPU-only PyTorch: much smaller and faster to install on a free Hugging Face Space
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pypdf>=4.0
+openai>=1.40
+pandas
+numpy
+requests

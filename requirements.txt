@@ -1,0 +1,9 @@
+# To run the notebook locally (in Colab, its first cell installs these)
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+openai>=1.40
+pypdf>=4.0
+pandas
+numpy
+requests
+jupyter

@@ -1,0 +1,12 @@
+# Offline test suite (no torch / sentence-transformers needed: the embedder is faked)
+faiss-cpu>=1.8
+pypdf>=4.0
+openai>=1.40
+httpx
+pandas
+numpy
+requests
+nbformat
+reportlab
+gradio==6.33.0
+pytest

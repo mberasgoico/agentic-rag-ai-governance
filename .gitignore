@@ -1,0 +1,19 @@
+# Secrets: never commit keys
+.env
+.env.*
+*.key
+
+# Downloaded source documents (fetched at runtime; some are copyrighted)
+kb_docs/
+*.pdf
+
+# Python / Jupyter / tooling
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.gradio/
+flagged/
+.DS_Store
